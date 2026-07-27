@@ -1,0 +1,109 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.header{
+    background-color: darkorange;
+    color: white;
+    padding: 20px;
+}
+
+.books{
+    padding: 10px;
+    vertical-align: top;
+}
+
+.book{
+    width: 30%;
+    padding: 10px;
+    background-color: darkorange;
+    color: white;
+    display: inline-block;
+    vertical-align: top;
+    border-radius: 10px;
+}
+
+.book button{
+    margin-top:10px;
+    border-radius: 10px;
+    border:0px;
+    padding:10px;
+}
+
+.add{
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    font-size:xx-large;
+    background-color: darkorange;
+    border: 0px;
+    color: white;
+    position: fixed;
+    left: 95%;
+    top: 90%;
+}
+
+.popup-screen{
+    background-color: black;
+    opacity: 80%;
+    width: 100%;
+    height:100%;
+    position: absolute;
+    left:0;
+    top:0;
+    z-index:1;
+    display: none;
+}
+
+.popup{
+    width: 40%;
+    top: 20%;
+    left: 30%;
+    background-color: darkorange;
+    position: absolute;
+    z-index:2;
+    padding: 20px;
+    border-radius: 10px;
+    display: none;
+}
+
+.popup input{
+    width: 100%;
+    background-color: transparent;
+    border:0px;
+    border-bottom: 1px;
+    margin: 10px;
+    border-bottom: solid 1px;
+}
+
+.popup textarea{
+    width: 100%;
+    background-color: transparent;
+    border: solid 1px;
+    margin: 10px;
+}
+
+.popup button{
+    background-color:black;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.popup input::placeholder{
+    color: black;
+}
+
+.popup textarea::placeholder{
+    color: black;
+}
+
+.popup input:focus{
+    outline: 0px;
+}
+
+.popup textarea:focus{
+    outline: 0px;
+}

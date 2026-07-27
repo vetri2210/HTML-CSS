@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       <div class="header">
+        <h1>BookStore</h1>
+       </div> 
+       
+       <div class="books" id="box">
+        <div class="book">
+            <h1>Mein kempf</h1>
+            <h3>Hitler</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo maiores adipisci qui inventore, consectetur quae. Ipsa quaerat deleniti velit tempora ullam exercitationem placeat illo vel!</p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+       </div>
+       
+        <button class="add" id="add-btn">+</button>
+
+       <div class="popup-screen" id="popup-screen">
+       </div> 
+
+       <div class="popup" id="popup-box">
+        <h2>Add a book</h2>
+        <form>
+            <input id="title" placeholder="Title">
+            <input id="author" placeholder="Author">
+            <textarea id="description" placeholder="Add a description"></textarea>   
+            <button id="add">Add</button>
+            <button id="close">Cancel</button>         
+        </form>
+       </div>
+
+       <script src="script.js"></script>
+    </body>
+</html>

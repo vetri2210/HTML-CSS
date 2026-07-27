@@ -1,0 +1,51 @@
+nav{
+    background-color: black;
+    color:white;
+    padding:20px;
+
+}
+ul{
+    display: inline-block;
+    margin-left: 1000px;
+}
+li{
+    display: inline-block;
+    margin-right:5px;
+    color:darkgray
+}
+li:hover{
+    color:white;
+}
+.searchbar{
+    text-align: center;
+    margin:50px;
+}
+input{ 
+    width:60%;
+    padding:20px;
+}
+img{
+    height:200px;
+    width:200px;
+}
+.products{
+    text-align: center;
+    padding: 10px;
+}
+.csk,.barca,.argentina{
+    display: inline-block;
+    margin: 40px;
+    border: 2px;
+    border-color: black;
+    border-style: solid;
+    height:300px;
+    width:300px;
+}
+.csk:hover,.barca:hover,.argentina:hover{
+    background-color: black;
+    color: white;
+}
+.about,.contact{
+    padding:20px;
+    text-align: center;
+}
